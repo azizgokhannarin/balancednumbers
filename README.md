@@ -18,4 +18,4 @@ This project explores the set of 70 unique 8-bit integers that contain exactly f
 ## Build
 ```bash
 g++ -std=c++17 -o balanced_numbers main.cpp
-./balanced_numbers
+./BalancedNumbers
